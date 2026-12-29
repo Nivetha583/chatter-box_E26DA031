@@ -4,8 +4,8 @@ import './App.css'
 function App() {
   const [msg, setMsg] = useState('')
   const [chats, setChats] = useState([
-    { id: 1, text: 'Hey Vicky! ChatterBox ready ah?', me: false },
-    { id: 2, text: 'Ready da, unique ah design panniten', me: true },
+    { id: 1, text: 'Hey Nivetha! Is ChatterBox ready?', me: false },
+    { id: 2, text: 'Yes, it is ready. I designed it uniquely!', me: true },
   ])
 
   const send = () => {
@@ -18,9 +18,9 @@ function App() {
     <div className="bg">
       <div className="phone">
         <div className="header">
-          <div className="avatar">V</div>
+          <div className="avatar">N</div>
           <div>
-            <h3>ChatterBox</h3>
+            <h3>Nivetha</h3>
             <p><span className="dot"></span> Online now</p>
           </div>
           <div className="badge">PRO</div>
@@ -39,7 +39,7 @@ function App() {
             value={msg}
             onChange={(e) => setMsg(e.target.value)}
             onKeyDown={(e) => e.key === 'Enter' && send()}
-            placeholder="Type something cool..."
+            placeholder="Type a message..."
           />
           <button onClick={send}>➤</button>
         </div>
